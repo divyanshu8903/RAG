@@ -1,2 +1,10 @@
+
+temp_uploads/
+
 .env
-.venv
+
+__pycache__/
+*.pyc
+
+venv/
+.venv/
